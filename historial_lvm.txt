@@ -1,0 +1,531 @@
+    1  ssh-keygen -t ed25519
+    2  pwd
+    3  ls -l
+    4  ls -la
+    5  cd .ssh
+    6  ls -l
+    7  cat id_ed25519.pub 
+    8  cat id_ed25519
+    9  clear
+   10  pwd
+   11  cd ~
+   12  pwd
+   13  clear
+   14  man man
+   15  man pwd
+   16  echo hola
+   17  echo $HOME
+   18  whoami
+   19  who
+   20  w
+   21  ls
+   22  ls -l
+   23  ls -la
+   24  cd repogit
+   25  cd ..
+   26  mkdir clase4
+   27  ls -l
+   28  echo la chispa
+   29  cd clase4
+   30  echo linea1 
+   31  echo linea1 > archivo1.txt
+   32  ls -l
+   33  cat archivo1.txt 
+   34  cat > archivo2.txt
+   35  ls -l
+   36  ls -la
+   37  cat *.txt
+   38  cat archivo1.txt >> archivo2.txt 
+   39  cat archivo2.txt 
+   40  cat archivo1.txt archivo2.txt > archivo3.txt
+   41  ls -l
+   42  ls -la
+   43  cat archivo3.txt 
+   44  mkdir 
+   45  mkdir documentos
+   46  ls -l
+   47  cd documentos/
+   48  ls -l
+   49  cd ..
+   50  cat archivo3.txt 
+   51  grep linea1
+   52  grep linea1 archivo3.txt 
+   53  grep LINEA1 archivo3.txt 
+   54  grep -i LINEAL1 archivo3.txt 
+   55  grep -i LINEA1 archivo3.txt 
+   56  grep -c linea1 archivo3.txt 
+   57  grep -n linea1 archivo3.txt 
+   58  grep -v linea1 archivo3.txt 
+   59  tree 
+   60  sudo apt install tree
+   61  tree
+   62  sudo snap install tree
+   63  tree
+   64  mkdir practica
+   65  ls -l
+   66  cd practica
+   67  ls -l
+   68  touch practica1.txt
+   69  ls -l
+   70  cp practica1.txt practica2.txt 
+   71  ls -l
+   72  rm practica1.txt 
+   73  ls -l
+   74  mv practica2.txt /home/vagrant/clase4
+   75  ls -l
+   76  cd ..
+   77  ls -l
+   78  mkdir practica
+   79  ls -l
+   80  rmdir practica
+   81  ls -l
+   82  id
+   83  exit
+   84  pwd
+   85  whoami
+   86  who
+   87  w
+   88  fd
+   89  id
+   90  grep -i vagrant /etc/passwd
+   91  cat /etc/passwd
+   92  grep -i vagrant /etc/passwd
+   93  cat /etc/shadow
+   94  sudo cat /etc/shadow
+   95  grep -i vagrant /etc/shadow
+   96  sudo grep -i vagrant /etc/shadow
+   97  cat /etc/group
+   98  grep vagrant /etc/group
+   99  sudo su
+  100  ls -l
+  101  cat arch_root.txt 
+  102  rm arch_root.txt 
+  103  ls -l
+  104  rm arch_root.txt 
+  105  ls -l
+  106  w
+  107  clear
+  108  groupadd alumnos
+  109  sudo groupadd alumnos
+  110  cat /etc/group
+  111  useradd -m -s /bin/bash -c "usuario pepe" -G alumnos pepe
+  112  sudo useradd -m -s /bin/bash -c "usuario pepe" -G alumnos pepe
+  113  cat /etc/passwd
+  114  cat /etc/group
+  115  ls -l /home
+  116  passwd pepe
+  117  sudo passwd pepe
+  118  su pepe
+  119  pepe
+  120  su - pepe
+  121  sudo usermod -aG sudo pepe 
+  122  su - pepe
+  123  clear
+  124  pwd
+  125  ls -l 
+  126  cd repogit
+  127  ls -l
+  128  git clone git@github.com:gonzaaa14/TP1_AySO_Martins_Gonzalo.git
+  129  ls -l
+  130  cd TP1_AySO_Martins_Gonzalo/
+  131  ls -l
+  132  cat /etc/os-release
+  133  grep HOME_URL /etc/os-release
+  134  grep -i home_url /etc/os-release
+  135  grep -i Home_url /etc/os-release
+  136  grep -i Home_url /etc/os-release > datos_url.txt
+  137  ls -l
+  138  exit
+  139  pwd
+  140  ls -l
+  141  cd repogit/
+  142  ls -l
+  143  cd TP1_AySO_Martins_Gonzalo/
+  144  cat /etc/os-release 
+  145  man grep
+  146  grep HOME_URL /etc/os-release 
+  147  grep home_url /etc/os-release 
+  148  grep i Home_url /etc/os-release 
+  149  whoami
+  150  echo “gonza=$(whoami)” > datos_usuario.txt
+  151  ls -l
+  152  git add .
+  153  git config --global user.email "gonzalomartins2020@gmail.com"
+  154  git config --global user.name "gonzaa14_"
+  155  git commit -m "ADD: agregado 1er
+  156  ejercicio sobre datos_usuarios.txt" 
+  157  git status
+  158  git push
+  159  grep
+  160  ls -l
+  161  tail -n1
+  162  cd ..
+  163  pwd
+  164  chgrp vagrant:vagrant /home/pepe/textopepe.txt
+  165  sudo chgrp vagrant:vagrant /home/pepe/textopepe.txt
+  166  chown vagrant:vagrant /home/pepe/textopepe.txt
+  167  sudo chown vagrant:vagrant /home/pepe/textopepe.txt
+  168  sudo ls -l /home/pepe
+  169  su - pepe
+  170  ls -l
+  171  mkdir clase6
+  172  ls -l
+  173  mkdir clase5
+  174  cd clase5
+  175  touch practica1.txt
+  176  ls -l
+  177  touch practica2.txt
+  178  chmod 600 practica1.txt 
+  179  chmod 444 practica2.txt 
+  180  ls -l
+  181  chmod 644 practica2.txt 
+  182  echo "linea1" >> practica2.txt 
+  183  cat practica2.txt 
+  184  cd ..
+  185  ls -l
+  186  chmod -R clase5/
+  187  chmod -R 777 clase5/ 
+  188  ls -l
+  189  cd clase5
+  190  ls -l
+  191  cd ..
+  192  chmof 666 clase5/*.txt
+  193  chmod 666 clase5/*.txt
+  194  ls -l clase5/
+  195  cd clase6/
+  196  cd $home
+  197  vagrant half
+  198  pepe half
+  199  ls -l
+  200  vagrant half
+  201  vagrant halt
+  202  sure vagrant haly
+  203  sure vagrant halt
+  204  cd ..
+  205  vagrant half
+  206  vagrant halt
+  207  ls -l
+  208  chmof 666 vagrant
+  209  exit
+  210  sudo vagrant halft
+  211  vagrant halt
+  212  sudo vagrant halt
+  213  vagrant halt
+  214  sudo vagrant halt
+  215  ls -l
+  216  cd repogit/
+  217  ls -l
+  218  cd TP1_AySO_Martins_Gonzalo/
+  219  grep 
+  220  [200~grep "model name" /proc/cpuinfo | head -n1 >>
+  221  datos_usuarios.txt~grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+  222  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+  223  cat datos_usuario.txt
+  224  ls -l
+  225  rm datos_usuarios.txt
+  226  ls -l
+  227  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuario.txt
+  228  ls -l
+  229  cat datos_usuario.txt
+  230  git add . 
+  231  git commit -m "añadiendo info de CPU"
+  232  git push
+  233  ls -l
+  234  cd readme.md
+  235  cat <<EOF>>README.md
+  236  alumno: gonzalo martins
+  237  division: 114
+  238  turno: mañana
+  239  EOF
+  240  git add README.md datos_usuarios.txt
+  241  git add README.md datos_usuario.txt
+  242  git commit -m "ADD: Añadiendo Readme y datos de usuario"
+  243  git push
+  244  mkdir -p /home/vagrant/{materia1,materia2}/uni{1..3}
+  245  ls -l
+  246  vim script_dir.sh
+  247  chmod 700 script_dir.sh 
+  248  ls -l
+  249  git add .
+  250  git commit -m "ADD:añadiendo script"
+  251  git push
+  252  history -a
+  253  cp ~/.bash_history ./Historial_comandos_Martins.txt
+  254  git add .
+  255  git commit -m "ADD: Historial de comandos de Martins"
+  256  git push
+  257  cd ..
+  258  cd $home 
+  259  vagrant halt
+  260  sudo vagrant halt
+  261  vagrant halt
+  262  vagrant up
+  263  vagrant halt --force
+  264  vagrant status
+  265  pwd
+  266  ls -l
+  267  vagrant halt
+  268  exit
+  269  su - pepe
+  270  exit
+  271  su pepe
+  272  exit
+  273  clar
+  274  clear
+  275  ls -l
+  276  clear
+  277  pwd
+  278  ls -l
+  279  tree materia1
+  280  tree materia2
+  281  ls repogit
+  282  cat datos_url
+  283  cat datos_url.txt
+  284  clear
+  285  tree
+  286  clear
+  287  pwd
+  288  cd repogit/
+  289  ls -l
+  290  cd TP1_AySO_Martins_Gonzalo/
+  291  ls -l
+  292  cat README.md 
+  293  cat script_dir.sh 
+  294  ls -l
+  295  ./script_dir.sh 
+  296  ls -l
+  297  clear
+  298  cd /home/vagrant
+  299  clear
+  300  pwd
+  301  cd repogit/
+  302  cd TP1_AySO_Martins_Gonzalo/
+  303  cat script_dir.sh 
+  304  clear
+  305  cd /home/vagrant
+  306  clear
+  307  pwd
+  308  clear
+  309  pwd
+  310  ls -l
+  311  tree materia1
+  312  tree materia2
+  313  cd repogit/
+  314  cd TP1_AySO_Martins_Gonzalo/
+  315  ls -l
+  316  cat script_dir.sh 
+  317  cat datos_url.txt
+  318  cd ..
+  319  cd /home/vagrant/
+  320  pwd
+  321  cd $HOME
+  322  cd $HOME/
+  323  EXIT
+  324  QUIT
+  325  vagrant halt
+  326  exit logout
+  327  pwd
+  328  whoami
+  329  sudo apt update
+  330  sudo apt install ansible -y
+  331  sudo apt list --installed 
+  332  sudo apt list --installed | grep
+  333  sudo apt list --installed | grep ansible
+  334  ls -la
+  335  cd .ssh
+  336  ls -l
+  337  cat authorized_keys 
+  338  cat id_ed25519 >> authorized_keys 
+  339  cat authorized_keys 
+  340  cat id_ed25519 >> authorized_keys 
+  341  cat authorized_keys 
+  342  cat id_ed25519 >> authorized_keys 
+  343  cat authorized_keys 
+  344  ls -l
+  345  cat authorized_keys 
+  346  ls -l
+  347  cat authorized_keys 
+  348  cat id_ed25519
+  349  cat id_ed25519 >> authorized_keys 
+  350  cat authorized_keys 
+  351  ls -l
+  352  cat authorized_keys 
+  353  vim authorized_keys 
+  354  cat authorized_keys 
+  355  cat id_ed25519.pub >> authorized_keys 
+  356  cat authorized_keys 
+  357  ip -a address
+  358  hostname -i
+  359  hostname -I
+  360  curl ifconfig.me
+  361  w
+  362  ssh vagrant@192.168.56.2
+  363  w
+  364  exit
+  365  w
+  366  cd ..
+  367  pwd
+  368  ls-l
+  369  ls -l
+  370  cd repogit/
+  371  ls -l
+  372  git clone https://github.com/upszot/UTN-FRA_SO_Ansible.git
+  373  cd UTN-FRA_SO_Ansible/
+  374  LS -L
+  375  ls -l
+  376  cd ejemplo_01
+  377  ls . l
+  378  ls -l
+  379  cat inventory 
+  380  cay playbook.yml 
+  381  cat playbook.yml 
+  382  ansible-playbook -i inventory playbook.yml
+  383  cd ..
+  384  ls -l
+  385  cd ejemplo_02
+  386  ls -l
+  387  ls -l files/
+  388  cat files/index.html 
+  389  cat inventory 
+  390  vim inventory 
+  391  ansible-playbook -i inventory playbook.yml
+  392  cat playbook.yml 
+  393  ls -l [200~ /var/www/html/index.html
+  394  ls -l  /var/www/html/index.html
+  395  cat  /var/www/html/index.html
+  396  cd ..
+  397  cd ejemplo_03
+  398  ls -l
+  399  ansible-galaxy role init role_114
+  400  ls -l
+  401  cd role_114/
+  402  ls -l
+  403  cd tasks/
+  404  ls -l
+  405  cat main.yml 
+  406  vim main.yml 
+  407  cd ..
+  408  cd
+  409  vagrant halt
+  410  cd
+  411  cd ..
+  412  vagrant halt
+  413  exit
+  414  clear
+  415  for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
+  416  # Add Docker's official GPG key:
+  417  sudo apt-get update
+  418  sudo apt-get install ca-certificates curl
+  419  sudo install -m 0755 -d /etc/apt/keyrings
+  420  sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+  421  sudo chmod a+r /etc/apt/keyrings/docker.asc
+  422  # Add the repository to Apt sources:
+  423  echo   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+  424    $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}") stable" |   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+  425  sudo apt-get update
+  426  sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  427  sudo docker run hello-world
+  428  sudo usermod -a -G docker $(whoami)
+  429  cat /etc/group
+  430  exit
+  431  sudo systemctl status docker
+  432  ls -l
+  433  cd repogit/
+  434  ls -l
+  435  git clone https://github.com/upszot/UTN-FRA_SO_Docker.git
+  436  ls -l
+  437  cd UTN-FRA_SO_Docker/
+  438  ls -l
+  439  cd ejemplo0
+  440  ls -l
+  441  cat 01_run.sh 
+  442  docker run -d -p 80:80 kennethreitz/httpbin
+  443  docker run -d -p 81:80 kennethreitz/httpbin
+  444  docker container ls
+  445  docker logs 2df36e288ee0 
+  446  sudo apt install net-tools
+  447  sudo netstat -putona | grep :80
+  448  sudo netstat -putona | grep :81
+  449  docker ps
+  450  soccker stop 2df
+  451  docker stop 2df
+  452  docker ps
+  453  cd ..
+  454  cd ejemplo1/
+  455  ls -l
+  456  ls -l share/html/
+  457  cat share/html/index.html 
+  458  cat run.sh 
+  459  docker run  -d   -p 81:80 -v "$PWD"/share/html:/usr/share/nginx/html nginx
+  460  docker ps
+  461  vim share/html/index.html 
+  462  exit
+  463  git clone git@github.com:gonzaaa14/TP2_MARTINS_GONZALO.git
+  464  ls -l
+  465  cd TP2_MARTINS_GONZALO/
+  466  config.vm.box = "ubuntu/jammy64"
+  467  cd ..
+  468  exit
+  469  clear
+  470  ls -l
+  471  cd TP2_MARTINS_GONZALO/
+  472  sudo fdisk -l
+  473  sudo fdisk /dev/sdd 
+  474  free
+  475  free -h
+  476  sudo mkswap /deb/sdd1
+  477  sudo mkswap /deb/sdd
+  478  sudo swapom /dev/sdd
+  479  sudo swapon /dev/sdd
+  480  sudo swapon /dev/sdd1
+  481  swapon /dev/sdd1
+  482  sudo swapon /dev/sdd1
+  483  sudo fdisk /dev/sdd
+  484  free -h
+  485  sudo mkswap /dev/sdd1
+  486  sudo mkswan /dev/sdd1
+  487  sudo swapon /dev/sdd1
+  488  free -h
+  489  sudo fkdisk dev/sdc
+  490  sudo fdisk dev/sdc
+  491  sudo fdisk /dev/sdc
+  492  sudo wipes -a /dev/sdc1
+  493  sudo wipeps -a /dev/sdc1
+  494  sudo wipefs -a /dev/sdc1
+  495  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+  496  pvs
+  497  sudo pvs
+  498  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+  499  sudo vgs
+  500  sudo pvs
+  501  sudo vgcreate vg_web /dev/sdc2
+  502  sudo pvs
+  503  sudo lvcreate -L 1G vg_web -n lv_web1
+  504  sudo lvcreate -L 512M vg_web -n lv_web2
+  505  sudo lvcreate -L 512M vg_web -n lv_web3
+  506  sudo lvs
+  507  sudo pvs
+  508  sudo fdisk -l
+  509  sudo nkfs.ext4 /dev/napper/vg_web-lv_web1
+  510  sudo mkfs.ext4 /dev/napper/vg_web-lv_web1
+  511  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+  512  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+  513  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+  514  sudo pvs > pvs.txt
+  515  sudo vgs > vgs.txt
+  516  sudo lvs > lvs.txt
+  517  history > historial_lvm.txt
+  518  git add .
+  519  cd..
+  520  cd 
+  521  pwd
+  522  cd repogit/
+  523  ls -l
+  524  git clone git@github.com:gonzaaa14/TP2_MARTINS_GONZALO.git
+  525  ls -l
+  526  cd TP2_MARTINS_GONZALO/
+  527  git add .
+  528  sudo pvs > pvs.txt
+  529  sudo vgs > vgs.txt
+  530  sudo lvs > lvs.txt
+  531  history > historial_lvm.txt
